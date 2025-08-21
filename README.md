@@ -26,3 +26,5 @@ It allows users to search for a city and get **real-time weather data** such as 
    ```bash
    git clone https://github.com/Fumika0523/weatherapp.git
    cd weatherapp
+
+<img width="1145" height="638" alt="image" src="https://github.com/user-attachments/assets/88a65112-476b-4eed-b33a-ee5700584f7b" />
